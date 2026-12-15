@@ -13,6 +13,6 @@ as such.
 No pitch has been rejected outright yet.
 
 To add an entry: when the maintainer rejects, withdraws or folds in a pitch,
-add a row at the top with the pitch's date, its name and one line, the
+open a pull request that adds a row at the top with the pitch's date, its name and one line, the
 status (Rejected, Withdrawn or Folded in) and the reason in the
 maintainer's words where given.

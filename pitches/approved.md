@@ -1,8 +1,10 @@
 # Approved pitches
 
 Pitches the maintainer approved, newest first. Each links to the library's
-own repository, which holds its pitch and novelty survey or, once built,
-its code. Pitch and survey documents aren't kept in this repository.
+own repository, which holds its pitch and novelty survey (and, for pitches
+approved from 2026-12-15 on, a separate build plan) or, once built, its
+code. Pitch and survey documents aren't kept in this repository. The pool's
+Proposed section lists the same libraries.
 
 | Pitched | Library | What it is | Status |
 |---|---|---|---|
@@ -17,6 +19,6 @@ its code. Pitch and survey documents aren't kept in this repository.
 | 2026-11-27 | [cl-api-ledger](https://github.com/thephoeron/cl-api-ledger) | Semantic-versioning checks for Common Lisp libraries. | Built: code and tests, version 0.0.1, no release tag yet. |
 
 To add an entry: when the maintainer approves a pitch and its repository
-exists, add a row at the top with the pitch's date, a link to the
+exists, open a pull request that adds a row at the top with the pitch's date, a link to the
 repository, one line on what the library does and its status. Update the
 status when the library is built or released.

@@ -9,11 +9,13 @@ own repository.
 
 ## What's here
 
-- [pool/candidates.md](pool/candidates.md): the idea pool. Every idea a run
-  considered but didn't pitch, with its domain and a novelty note, plus
-  ideas proposed by others and the ideas the maintainer rejected.
+- [pool/candidates.md](pool/candidates.md): the idea pool. One ranked list
+  of the ideas runs considered but didn't pitch and ideas proposed by
+  others, each with its domain and a novelty note; the approved pitches;
+  and the rejected ideas, with how and why.
 - [pitches/approved.md](pitches/approved.md): approved pitches, each linked
-  to its library's repository, which holds the pitch and the survey.
+  to its library's repository, which holds the pitch, the survey and a
+  build plan, with each library's status.
 - [pitches/rejected.md](pitches/rejected.md): rejected, withdrawn and
   folded-in pitches, with the reasons.
 - [method/pitch-run.md](method/pitch-run.md): the instructions for one
@@ -34,9 +36,36 @@ Whichever way you run it, start the same way:
    [method/pitch-run.md](method/pitch-run.md): a working folder, the
    libraries you maintain, any sources you want left out, and your pool.
 
-The runs work best when Claude can install a Common Lisp in its workspace
-(the original project uses SBCL) and reach quickdocs.org, ultralisp.org
-and github.com.
+### What the workspace needs
+
+Claude works in a cloud workspace, and each run needs two things there:
+
+- **A working SBCL,** from the latest binary release on sbcl.org, or the
+  system's package if that fails. The run uses it for its scripts and to
+  check release archives.
+- **A working Quicklisp,** installed with the installer from quicklisp.org
+  and loaded in SBCL, for libraries the run's scripts need.
+
+Ask Claude to install both and show `sbcl --version` and a loaded
+Quicklisp before the first run. Workspaces can be reset between sessions,
+so the run checks both at the start and reinstalls whatever is missing.
+
+The workspace's network allowlist must also include these sites. How you
+change the allowlist depends on the app.
+
+| Site | Used for |
+|---|---|
+| `sbcl.org`, `www.sbcl.org` | SBCL downloads and release notes |
+| `downloads.sourceforge.net`, `*.dl.sourceforge.net` | SBCL binary downloads |
+| `quicklisp.org`, `beta.quicklisp.org` | The Quicklisp installer, its dist, and release archives for surveys |
+| `quickdocs.org` | Searching the Quicklisp dist |
+| `ultralisp.org`, `dist.ultralisp.org` | Searching Ultralisp, and its release archives |
+| `github.com`, `api.github.com`, `codeload.github.com`, `raw.githubusercontent.com` | Reading candidate libraries, searching GitHub, and opening pull requests |
+| `common-lisp.net`, `gitlab.common-lisp.net` | Reading libraries hosted there |
+
+Web searches don't need allowlist entries. A run that can't reach a site
+carries on and lists it under "Refused sites" in its status file, so you
+can add it.
 
 ### In Claude Duet (recommended)
 
@@ -46,8 +75,9 @@ availability varies, so check the app first.
 
 1. **Make a channel** for the project, so its files, tasks and notes stay
    together.
-2. **Connect GitHub** in the app, so Claude can commit new ideas to your
-   pool and create a repository when you approve a pitch.
+2. **Connect GitHub** in the app, so Claude can open a pull request with
+   each run's new ideas and create a repository when you approve a pitch.
+   Set up the workspace as above.
 3. **Give Claude the method.** Share your filled-in `method/pitch-run.md`
    and `method/pitch-report.md` in the channel and ask Claude to keep them
    as the project's instructions.
@@ -57,41 +87,50 @@ availability varies, so check the app first.
    a scheduled task can't do the longer work on its own, have it post a
    short note in the channel that tells Claude to start the run.
 5. **Decide on each pitch.** Reply to the morning report to approve or
-   reject it. Claude records the decision in `pitches/approved.md` or
-   `pitches/rejected.md`, and on approval creates the library's repository
-   with the pitch and survey in it.
+   reject it, and merge the run's pool pull request when you're happy with
+   it. On approval, Claude creates the library's repository with the
+   pitch, the survey and a build plan, and opens a pull request that
+   records the decision.
 
 ### Manually with Claude
 
 Without Claude Duet, you can run the same method with Claude yourself.
 
 1. **Pick where Claude works.** Claude Code is the best fit: it can install
-   a Lisp, search the web, read release archives and commit to your
-   repository. A claude.ai project with web search on also works for the
-   pitch, but may not be able to download and read release archives, so
-   its surveys will be thinner.
+   SBCL and Quicklisp, search the web, read release archives and open pull
+   requests on your repository. In a cloud workspace, set it up as above;
+   on your own computer, install SBCL and Quicklisp there. A claude.ai
+   project with web search on also works for the pitch, but may not be
+   able to download and read release archives, so its surveys will be
+   thinner.
 2. **Give Claude the method.** In Claude Code, open your fork. In a
    claude.ai project, add the two `method/` files and your pool to the
    project's files.
 3. **Run it.** Each day, ask Claude to "follow method/pitch-run.md for
    today", then to report with `method/pitch-report.md`. If your setup can
    schedule tasks, schedule the same request instead.
-4. **Record decisions yourself**, in `pitches/approved.md` or
-   `pitches/rejected.md`, and commit any pool changes Claude couldn't.
+4. **Review and record.** Merge each run's pool pull request, and open one
+   yourself for any pool change Claude couldn't. Record decisions in the
+   pool and in `pitches/approved.md` or `pitches/rejected.md`.
 
 Other agents that can search the web, read files and run Common Lisp can
 follow the same two files.
 
 ## Take part
 
-- **Propose an idea:** open an issue, or a pull request that adds the idea
-  under "Proposed" in [pool/candidates.md](pool/candidates.md), with its
-  domain, one line on what it does, and what you know about prior art.
-  Ideas from other languages' ecosystems with no Common Lisp counterpart
-  are especially welcome.
+Changes to the pool come as pull requests, each one separate: to your own
+fork's pool if you run the project yourself, or to this repository to
+share an idea here. A merged pull request makes you a contributor; it
+doesn't give push access to main.
+
+- **Propose an idea:** open a pull request that adds the idea to Open in
+  [pool/candidates.md](pool/candidates.md) at the rank you think it
+  deserves, with its domain, one line on what it does, what you know about
+  prior art, and the date. Ideas from other languages' ecosystems with no
+  Common Lisp counterpart are especially welcome.
 - **Correct a novelty note:** if you know a Lisp library that already does
-  what an entry describes, open an issue or pull request naming it. That
-  saves a run from pitching it.
+  what an entry describes, open a pull request that names it in the note.
+  That saves a run from pitching it.
 - **Build one:** if you'd like to build an idea from the pool or an approved
   pitch, open an issue first so efforts don't overlap.
 
