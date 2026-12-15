@@ -67,7 +67,7 @@ Lisp programmers by being useful in their own libraries and software.
 - **Pool:** then read `pool/candidates.md` in full. You may pitch an Open
   entry instead of a new idea only if it ranks above every new candidate on
   the decision criteria in [criteria.md](criteria.md); say so in the
-  pitch. Never pitch anything under Proposed (already approved) or
+  pitch. Never pitch anything under Approved or
   Rejected.
 - **Fold-in check:** after choosing, check whether the idea would fit better
   as a feature of one of your libraries, judged by whether its core concept
@@ -122,7 +122,7 @@ description, a novelty note and `Added <today>`, and renumber the list.
 Write "from memory" in any note that no search has checked. If an idea is
 already listed, update that entry instead of adding a duplicate, and move
 it if its novelty note changed. If you pitched an Open entry, remove it.
-Change nothing under Proposed or Rejected.
+Change nothing under Approved or Rejected.
 
 Put the change on a new branch, commit only `pool/candidates.md` with a
 message like `Add the <today> pitch run's candidates`, and open it as its
@@ -150,8 +150,10 @@ three documents:
   turned into a hierarchy no more than three levels deep, such as
   milestones, the tasks in each milestone, and the steps in each task.
 
-Then, in one pull request, add the library under Proposed in
-`pool/candidates.md` and a row to `pitches/approved.md`.
+Then, in one pull request, add the library under Approved in
+`pool/candidates.md`, with the status "pitch only", and a row to
+`pitches/approved.md`. When the library is built or released, update its
+status in both files by another pull request.
 
 When they reject, withdraw or fold in a pitch, open a pull request that
 adds it under Rejected in `pool/candidates.md`, with how and why, and a row

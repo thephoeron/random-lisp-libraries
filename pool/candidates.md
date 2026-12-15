@@ -15,9 +15,12 @@ Rules:
   description, a novelty note and the date it was added. A new idea goes in
   at its rank, and an entry moves when a survey changes its novelty note.
   An idea already listed gets its entry updated, not a duplicate.
-- **Proposed** lists the pitches the maintainer approved, each linking to
-  its library's repository. [pitches/approved.md](../pitches/approved.md)
-  tracks their status.
+- **Approved** lists the pitches the maintainer approved, each linking to
+  its library's repository, with its status: pitch only (pitch and
+  survey, no code yet), built (code and tests, no release tag yet), or
+  released (with its latest release). Update an entry's status when its
+  library is built or released. [pitches/approved.md](../pitches/approved.md)
+  keeps the same list as a table.
 - **Rejected** lists ideas that won't be pitched, with how and why. An
   entry moves there only on the maintainer's word, and a rejected idea is
   never pitched.
@@ -64,19 +67,19 @@ Rules:
 32. **Article extraction** (web): pulls the main text from web pages, like Mozilla's Readability. Novelty from memory: the Nyxt browser may have something like it; unchecked. Added 2026-12-14.
 33. **Parquet reader** (data formats): reads Apache Parquet files; a big job. Novelty from memory: partial prior art may exist; unchecked. Added 2026-12-13.
 
-## Proposed
+## Approved
 
 Approved pitches, newest first. Each links to its library's repository.
 
-1. [cl-flexbox](https://github.com/thephoeron/cl-flexbox) (user interfaces), pitched 2026-12-14: a portable, toolkit-independent flexbox layout engine.
-2. [cl-photonic](https://github.com/thephoeron/cl-photonic) (quantum computing), pitched 2026-12-13: simulation of programmable linear-optical (photonic quantum) processors.
-3. [cl-residue](https://github.com/thephoeron/cl-residue) (testing), pitched 2026-12-03: finds tests that leak state, and the tests they break.
-4. [cl-falsify](https://github.com/thephoeron/cl-falsify) (testing), pitched 2026-12-03: a test framework that treats every test as an experiment.
-5. [cl-assay](https://github.com/thephoeron/cl-assay) (testing), pitched 2026-12-01: property tests for the contracts of Common Lisp's own extension points.
-6. [cl-feature-matrix](https://github.com/thephoeron/cl-feature-matrix) (developer tools), pitched 2026-11-30: per-implementation projection and checking of `#+`/`#-` code.
-7. [cl-interleave](https://github.com/thephoeron/cl-interleave) (concurrency), pitched 2026-11-29: controlled scheduling and systematic interleaving tests for threaded code.
-8. [cl-failpoints](https://github.com/thephoeron/cl-failpoints) (testing), pitched 2026-11-28: named fault-injection points and systematic failure sweeps.
-9. [cl-api-ledger](https://github.com/thephoeron/cl-api-ledger) (developer tools), pitched 2026-11-27: semantic-versioning checks for Common Lisp libraries.
+1. [cl-flexbox](https://github.com/thephoeron/cl-flexbox) (user interfaces), pitched 2026-12-14: a portable, toolkit-independent flexbox layout engine. **Status: pitch only, no code yet.**
+2. [cl-photonic](https://github.com/thephoeron/cl-photonic) (quantum computing), pitched 2026-12-13: simulation of programmable linear-optical (photonic quantum) processors. **Status: pitch only, no code yet.**
+3. [cl-residue](https://github.com/thephoeron/cl-residue) (testing), pitched 2026-12-03: finds tests that leak state, and the tests they break. **Status: built, version 0.1.0, no release tag yet.**
+4. [cl-falsify](https://github.com/thephoeron/cl-falsify) (testing), pitched 2026-12-03: a test framework that treats every test as an experiment. **Status: released, v0.1.1.**
+5. [cl-assay](https://github.com/thephoeron/cl-assay) (testing), pitched 2026-12-01: property tests for the contracts of Common Lisp's own extension points. **Status: built, version 0.1.0, no release tag yet.**
+6. [cl-feature-matrix](https://github.com/thephoeron/cl-feature-matrix) (developer tools), pitched 2026-11-30: per-implementation projection and checking of `#+`/`#-` code. **Status: built, version 0.1.0, no release tag yet.**
+7. [cl-interleave](https://github.com/thephoeron/cl-interleave) (concurrency), pitched 2026-11-29: controlled scheduling and systematic interleaving tests for threaded code. **Status: built, version 0.0.1, no release tag yet.**
+8. [cl-failpoints](https://github.com/thephoeron/cl-failpoints) (testing), pitched 2026-11-28: named fault-injection points and systematic failure sweeps. **Status: built, version 0.0.1, no release tag yet.**
+9. [cl-api-ledger](https://github.com/thephoeron/cl-api-ledger) (developer tools), pitched 2026-11-27: semantic-versioning checks for Common Lisp libraries. **Status: built, version 0.0.1, no release tag yet.**
 
 ## Rejected
 

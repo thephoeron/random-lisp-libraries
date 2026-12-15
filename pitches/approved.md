@@ -4,7 +4,7 @@ Pitches the maintainer approved, newest first. Each links to the library's
 own repository, which holds its pitch and novelty survey (and, for pitches
 approved from 2026-12-15 on, a separate build plan) or, once built, its
 code. Pitch and survey documents aren't kept in this repository. The pool's
-Proposed section lists the same libraries.
+Approved section lists the same libraries.
 
 | Pitched | Library | What it is | Status |
 |---|---|---|---|
