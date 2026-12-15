@@ -17,10 +17,13 @@ Before the first run, decide and write down for the agent:
 - **Your libraries:** the libraries you already maintain, with a README or
   roadmap for each, so the run can check whether an idea fits better as a
   feature of one of them.
-- **Barred sources:** any company, project or body of work you don't want
-  used as a source. Keep the list in your private notes for the agent. The
-  agent never uses those sources and never names them in anything it
-  writes.
+- **Exclusions:** any company, project, source or kind of idea you don't
+  want used. Tell Claude, which keeps them in its memory with your other
+  preferences, not in this repository. The run never uses an excluded
+  source and never names it in anything it writes.
+- **Criteria and domains:** [criteria.md](criteria.md) and
+  [domains.md](domains.md) hold the decision criteria and the domains a
+  run draws from. Edit your fork's copies to change them.
 - **Your pool:** your fork's `pool/candidates.md`, or this repository's if
   you contribute to it. Pool changes always go in as a pull request to
   that repository, since push access to its main branch isn't assumed.
@@ -48,19 +51,13 @@ novel: no existing Lisp library attempts it. It can come from any kind of
 software library, not only programming tools, and it should benefit Common
 Lisp programmers by being useful in their own libraries and software.
 
-- **Domains:** draw candidates from at least 5 domains, such as data
-  formats and parsing, networking and protocols, numerics and scientific
-  computing, text and language, graphics, audio and media, databases and
-  storage, concurrency and distributed systems, cryptography and security,
-  user interfaces, operating-system interfaces, machine learning, web, games
-  and simulation, document generation, geospatial, finance, quantum
-  computing, or developer tools. At most one candidate may be a testing,
-  verification or compiler tool.
+- **Domains:** read [domains.md](domains.md) and follow its rules: draw
+  candidates from at least 5 of its domains, with at most one testing,
+  verification or compiler tool, and choose an idea that shares no domain
+  with the last 3 pitches.
 - **Sources:** a good source is a library that is widely used in another
   language's ecosystem (Python, Rust, JavaScript, Go, Java and others) and
-  has no Common Lisp counterpart. Never use a barred source.
-- **Variety:** the chosen idea must not share a domain with any of the last
-  3 pitches.
+  has no Common Lisp counterpart. Never use an excluded source.
 - **Order:** generate the new candidates first. Then read every earlier
   pitch and survey in full, and this repository's `pitches/approved.md` and
   `pitches/rejected.md`, to rule ideas out: anything already pitched,
@@ -69,8 +66,9 @@ Lisp programmers by being useful in their own libraries and software.
   say which documents you read for this check.
 - **Pool:** then read `pool/candidates.md` in full. You may pitch an Open
   entry instead of a new idea only if it ranks above every new candidate on
-  the decision criteria; say so in the pitch. Never pitch anything under
-  Proposed (already approved) or Rejected.
+  the decision criteria in [criteria.md](criteria.md); say so in the
+  pitch. Never pitch anything under Proposed (already approved) or
+  Rejected.
 - **Fold-in check:** after choosing, check whether the idea would fit better
   as a feature of one of your libraries, judged by whether its core concept
   matches that library's purpose and whether it would reuse substantial
@@ -78,8 +76,8 @@ Lisp programmers by being useful in their own libraries and software.
   verdict with concrete reasons. If it fits better as a feature, still write
   the pitch, say so in its status line and recommend folding it in.
 - **Alternatives:** include a section listing the other new ideas this run
-  came up with, ranked by the decision criteria (novelty, the gap it fills,
-  usefulness to Common Lisp programmers, fit with existing libraries), each
+  came up with, ranked by the decision criteria in
+  [criteria.md](criteria.md), each
   with its domain and a line on why it ranked where it did. List only this
   run's new ideas, not pool entries. End the section with a line saying
   these ideas will be added to the pool, linking to `pool/candidates.md`.

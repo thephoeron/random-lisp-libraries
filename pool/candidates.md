@@ -3,13 +3,15 @@
 Library ideas that a daily pitch run considered but didn't pitch, ideas
 proposed by others, the pitches the maintainer approved, and the ideas that
 were rejected. Anyone can browse it. A run may pitch an Open idea when it
-beats every new candidate on the decision criteria.
+beats every new candidate on the decision criteria in
+[method/criteria.md](../method/criteria.md).
 
 Rules:
-- **Open** is one list, ranked by the decision criteria, in this order:
-  novelty, the gap it fills, usefulness to Common Lisp programmers, then fit
-  with existing libraries (an idea that would fit better inside another
-  library ranks lower). Each entry gives its domain, a one-line
+- **Open** is one list, ranked by the decision criteria in
+  [method/criteria.md](../method/criteria.md): novelty, the gap it fills,
+  usefulness to Common Lisp programmers, then fit with existing libraries.
+  Domains come from [method/domains.md](../method/domains.md). Each entry
+  gives its domain, a one-line
   description, a novelty note and the date it was added. A new idea goes in
   at its rank, and an entry moves when a survey changes its novelty note.
   An idea already listed gets its entry updated, not a duplicate.
@@ -21,7 +23,7 @@ Rules:
   never pitched.
 - Novelty notes marked "from memory" are unchecked until a survey runs.
   "I" in a note is the agent that ran the pitch that added it.
-- Sources the maintainer has barred are never named here or used as sources.
+- Sources a user has excluded are never named here or used as sources.
 - Every change to this file comes as its own pull request: to your fork's
   copy if you run the project yourself, or to this repository to share an
   idea here. See the README.

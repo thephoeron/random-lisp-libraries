@@ -20,6 +20,9 @@ own repository.
   folded-in pitches, with the reasons.
 - [method/pitch-run.md](method/pitch-run.md): the instructions for one
   daily run, written so you can give them to Claude or another agent.
+- [method/criteria.md](method/criteria.md): the decision criteria that rank
+  candidate ideas, and [method/domains.md](method/domains.md): the domains
+  a run draws them from. Edit both to suit your own runs.
 - [method/pitch-report.md](method/pitch-report.md): the instructions for
   the short report after each run.
 
@@ -34,7 +37,9 @@ Whichever way you run it, start the same way:
    `pool/candidates.md` into your own.
 2. Fill in the "Your setup" section of
    [method/pitch-run.md](method/pitch-run.md): a working folder, the
-   libraries you maintain, any sources you want left out, and your pool.
+   libraries you maintain and your pool. Adjust `method/criteria.md` and
+   `method/domains.md` if you like. Tell Claude about any sources or ideas
+   you want left out; it keeps those in its memory, not in the repository.
 
 ### What the workspace needs
 
