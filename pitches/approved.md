@@ -8,6 +8,8 @@ Approved section lists the same libraries.
 
 | Pitched | Library | What it is | Status |
 |---|---|---|---|
+| 2026-12-16 | [cl-passkey](https://github.com/thephoeron/cl-passkey) | Portable WebAuthn and passkey verification for Common Lisp web servers: builds the options and checks the registration and sign-in responses. | Pitch only: pitch, survey and build plan, no code yet. |
+| 2026-12-15 | [cl-hnsw](https://github.com/thephoeron/cl-hnsw) | A portable approximate nearest-neighbour index (HNSW graphs) for embedding vectors and other similarity search. | Pitch only: pitch, survey and build plan, no code yet. |
 | 2026-12-14 | [cl-flexbox](https://github.com/thephoeron/cl-flexbox) | A portable, toolkit-independent flexbox layout engine: styled boxes in, a position and size for every box out. | Pitch only: pitch and survey, no code yet. |
 | 2026-12-13 | [cl-photonic](https://github.com/thephoeron/cl-photonic) | Simulation of programmable linear-optical (photonic quantum) processors, as a hardware back end of open-blackfire. | Pitch only: pitch and survey, no code yet. |
 | 2026-12-03 | [cl-residue](https://github.com/thephoeron/cl-residue) | Finds tests that leak state, and the tests they break. | Built: code and tests, version 0.1.0, no release tag yet. |
