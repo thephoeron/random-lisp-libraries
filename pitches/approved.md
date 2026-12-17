@@ -8,6 +8,7 @@ Approved section lists the same libraries.
 
 | Pitched | Library | What it is | Status |
 |---|---|---|---|
+| 2026-12-17 | [cl-palette](https://github.com/thephoeron/cl-palette) | Portable colour quantization and dithering for truecolour images (median cut, octree, Wu, k-means; error-diffusion and ordered dithering), for GIF, PNG8 and terminal output. | Pitch only: pitch, survey and build plan, no code yet. |
 | 2026-12-16 | [cl-passkey](https://github.com/thephoeron/cl-passkey) | Portable WebAuthn and passkey verification for Common Lisp web servers: builds the options and checks the registration and sign-in responses. | Pitch only: pitch, survey and build plan, no code yet. |
 | 2026-12-15 | [cl-hnsw](https://github.com/thephoeron/cl-hnsw) | A portable approximate nearest-neighbour index (HNSW graphs) for embedding vectors and other similarity search. | Pitch only: pitch, survey and build plan, no code yet. |
 | 2026-12-14 | [cl-flexbox](https://github.com/thephoeron/cl-flexbox) | A portable, toolkit-independent flexbox layout engine: styled boxes in, a position and size for every box out. | Pitch only: pitch and survey, no code yet. |
