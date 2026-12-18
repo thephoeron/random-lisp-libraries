@@ -111,7 +111,7 @@ Approved pitches, newest first. Each links to its library's repository.
 3. [cl-passkey](https://github.com/thephoeron/cl-passkey) (web; cryptography and security), pitched 2026-12-16: portable WebAuthn and passkey verification for Common Lisp web servers. **Status: pitch only, no code yet.**
 4. [cl-hnsw](https://github.com/thephoeron/cl-hnsw) (machine learning), pitched 2026-12-15: a portable approximate nearest-neighbour index using HNSW graphs. **Status: pitch only, no code yet.**
 5. [cl-flexbox](https://github.com/thephoeron/cl-flexbox) (user interfaces), pitched 2026-12-14: a portable, toolkit-independent flexbox layout engine. **Status: pitch only, no code yet.**
-6. [cl-photonic](https://github.com/thephoeron/cl-photonic) (quantum computing), pitched 2026-12-13: simulation of programmable linear-optical (photonic quantum) processors. **Status: pitch only, no code yet.**
+6. [cl-photonic](https://github.com/thephoeron/cl-photonic) (quantum computing), pitched 2026-12-13: simulation of programmable linear-optical (photonic quantum) processors. **Status: built, version 0.1.0, no release tag yet.**
 7. [cl-residue](https://github.com/thephoeron/cl-residue) (testing), pitched 2026-12-03: finds tests that leak state, and the tests they break. **Status: built, version 0.1.0, no release tag yet.**
 8. [cl-falsify](https://github.com/thephoeron/cl-falsify) (testing), pitched 2026-12-03: a test framework that treats every test as an experiment. **Status: released, v0.1.1.**
 9. [cl-assay](https://github.com/thephoeron/cl-assay) (testing), pitched 2026-12-01: property tests for the contracts of Common Lisp's own extension points. **Status: built, version 0.1.0, no release tag yet.**
