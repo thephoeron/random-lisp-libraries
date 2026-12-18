@@ -18,6 +18,10 @@ own repository.
   build plan, with each library's status.
 - [pitches/rejected.md](pitches/rejected.md): rejected, withdrawn and
   folded-in pitches, with the reasons.
+- [pitches/set-aside/](pitches/set-aside/): pitches the maintainer set
+  aside, neither approved nor rejected, each with its novelty survey. File
+  names inside them that start with `claude/` are in the pitch run's
+  working folder, not in this repository.
 - [method/pitch-run.md](method/pitch-run.md): the instructions for one
   daily run, written so you can give them to Claude or another agent.
 - [method/criteria.md](method/criteria.md): the decision criteria that rank
@@ -26,8 +30,8 @@ own repository.
 - [method/pitch-report.md](method/pitch-report.md): the instructions for
   the short report after each run.
 
-Past pitch and survey documents aren't kept here: approved ones live in
-their libraries' repositories.
+Other past pitch and survey documents aren't kept here: approved ones live
+in their libraries' repositories.
 
 ## Run it yourself
 
