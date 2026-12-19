@@ -106,19 +106,20 @@ Rules:
 
 Approved pitches, newest first. Each links to its library's repository.
 
-1. [cl-structural-diff](https://github.com/thephoeron/cl-structural-diff) (developer tools), pitched 2026-12-18: structural diff, patch and three-way merge for Lisp code, with free text and other languages on the roadmap. **Status: pitch only, no code yet.**
-2. [cl-palette](https://github.com/thephoeron/cl-palette) (graphics), pitched 2026-12-17: portable colour quantization and dithering for truecolour images, for GIF, PNG8 and terminal output. **Status: pitch only, no code yet.**
-3. [cl-passkey](https://github.com/thephoeron/cl-passkey) (web; cryptography and security), pitched 2026-12-16: portable WebAuthn and passkey verification for Common Lisp web servers. **Status: pitch only, no code yet.**
-4. [cl-hnsw](https://github.com/thephoeron/cl-hnsw) (machine learning), pitched 2026-12-15: a portable approximate nearest-neighbour index using HNSW graphs. **Status: pitch only, no code yet.**
-5. [cl-flexbox](https://github.com/thephoeron/cl-flexbox) (user interfaces), pitched 2026-12-14: a portable, toolkit-independent flexbox layout engine. **Status: pitch only, no code yet.**
-6. [cl-photonic](https://github.com/thephoeron/cl-photonic) (quantum computing), pitched 2026-12-13: simulation of programmable linear-optical (photonic quantum) processors. **Status: released, v0.1.0.**
-7. [cl-residue](https://github.com/thephoeron/cl-residue) (testing), pitched 2026-12-03: finds tests that leak state, and the tests they break. **Status: built, version 0.1.0, no release tag yet.**
-8. [cl-falsify](https://github.com/thephoeron/cl-falsify) (testing), pitched 2026-12-03: a test framework that treats every test as an experiment. **Status: released, v0.1.1.**
-9. [cl-assay](https://github.com/thephoeron/cl-assay) (testing), pitched 2026-12-01: property tests for the contracts of Common Lisp's own extension points. **Status: built, version 0.1.0, no release tag yet.**
-10. [cl-feature-matrix](https://github.com/thephoeron/cl-feature-matrix) (developer tools), pitched 2026-11-30: per-implementation projection and checking of `#+`/`#-` code. **Status: built, version 0.1.0, no release tag yet.**
-11. [cl-interleave](https://github.com/thephoeron/cl-interleave) (concurrency), pitched 2026-11-29: controlled scheduling and systematic interleaving tests for threaded code. **Status: built, version 0.0.1, no release tag yet.**
-12. [cl-failpoints](https://github.com/thephoeron/cl-failpoints) (testing), pitched 2026-11-28: named fault-injection points and systematic failure sweeps. **Status: built, version 0.0.1, no release tag yet.**
-13. [cl-api-ledger](https://github.com/thephoeron/cl-api-ledger) (developer tools), pitched 2026-11-27: semantic-versioning checks for Common Lisp libraries. **Status: built, version 0.0.1, no release tag yet.**
+1. [cl-fermion](https://github.com/thephoeron/cl-fermion) (quantum computing), pitched 2026-12-19: fermion-to-qubit mappings (Jordan–Wigner, parity, Bravyi–Kitaev) and second-quantized Hamiltonians from molecular integrals and lattice models, with Quil output. **Status: pitch only, no code yet.**
+2. [cl-structural-diff](https://github.com/thephoeron/cl-structural-diff) (developer tools), pitched 2026-12-18: structural diff, patch and three-way merge for Lisp code, with free text and other languages on the roadmap. **Status: pitch only, no code yet.**
+3. [cl-palette](https://github.com/thephoeron/cl-palette) (graphics), pitched 2026-12-17: portable colour quantization and dithering for truecolour images, for GIF, PNG8 and terminal output. **Status: pitch only, no code yet.**
+4. [cl-passkey](https://github.com/thephoeron/cl-passkey) (web; cryptography and security), pitched 2026-12-16: portable WebAuthn and passkey verification for Common Lisp web servers. **Status: pitch only, no code yet.**
+5. [cl-hnsw](https://github.com/thephoeron/cl-hnsw) (machine learning), pitched 2026-12-15: a portable approximate nearest-neighbour index using HNSW graphs. **Status: pitch only, no code yet.**
+6. [cl-flexbox](https://github.com/thephoeron/cl-flexbox) (user interfaces), pitched 2026-12-14: a portable, toolkit-independent flexbox layout engine. **Status: pitch only, no code yet.**
+7. [cl-photonic](https://github.com/thephoeron/cl-photonic) (quantum computing), pitched 2026-12-13: simulation of programmable linear-optical (photonic quantum) processors. **Status: released, v0.1.0.**
+8. [cl-residue](https://github.com/thephoeron/cl-residue) (testing), pitched 2026-12-03: finds tests that leak state, and the tests they break. **Status: built, version 0.1.0, no release tag yet.**
+9. [cl-falsify](https://github.com/thephoeron/cl-falsify) (testing), pitched 2026-12-03: a test framework that treats every test as an experiment. **Status: released, v0.1.1.**
+10. [cl-assay](https://github.com/thephoeron/cl-assay) (testing), pitched 2026-12-01: property tests for the contracts of Common Lisp's own extension points. **Status: built, version 0.1.0, no release tag yet.**
+11. [cl-feature-matrix](https://github.com/thephoeron/cl-feature-matrix) (developer tools), pitched 2026-11-30: per-implementation projection and checking of `#+`/`#-` code. **Status: built, version 0.1.0, no release tag yet.**
+12. [cl-interleave](https://github.com/thephoeron/cl-interleave) (concurrency), pitched 2026-11-29: controlled scheduling and systematic interleaving tests for threaded code. **Status: built, version 0.0.1, no release tag yet.**
+13. [cl-failpoints](https://github.com/thephoeron/cl-failpoints) (testing), pitched 2026-11-28: named fault-injection points and systematic failure sweeps. **Status: built, version 0.0.1, no release tag yet.**
+14. [cl-api-ledger](https://github.com/thephoeron/cl-api-ledger) (developer tools), pitched 2026-11-27: semantic-versioning checks for Common Lisp libraries. **Status: built, version 0.0.1, no release tag yet.**
 
 ## Rejected
 
