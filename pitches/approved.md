@@ -8,6 +8,7 @@ Approved section lists the same libraries.
 
 | Pitched | Library | What it is | Status |
 |---|---|---|---|
+| 2026-12-24 | [cl-dmrg](https://github.com/thephoeron/cl-dmrg) | Matrix product states and operators for one-dimensional quantum many-body problems: ground states by DMRG and time evolution by TEBD, in floating point with controlled truncation. | Pitch only: pitch, survey and build plan, no code yet. |
 | 2026-12-19 | [cl-fermion](https://github.com/thephoeron/cl-fermion) | Fermionic operators and fermion-to-qubit mappings (Jordan–Wigner, parity, Bravyi–Kitaev) that turn molecular integrals and lattice models into qubit Hamiltonians, with Quil output for quilc and qvm. | Pitch only: pitch, survey and build plan, no code yet. |
 | 2026-12-18 | [cl-structural-diff](https://github.com/thephoeron/cl-structural-diff) | Structural diff, patch and three-way merge for Lisp code, comparing trees instead of lines; free text, other Lisp dialects and other languages are on the roadmap through one syntax definition language. | Pitch only: pitch, survey and build plan, no code yet. |
 | 2026-12-17 | [cl-palette](https://github.com/thephoeron/cl-palette) | Portable colour quantization and dithering for truecolour images (median cut, octree, Wu, k-means; error-diffusion and ordered dithering), for GIF, PNG8 and terminal output. | Pitch only: pitch, survey and build plan, no code yet. |
