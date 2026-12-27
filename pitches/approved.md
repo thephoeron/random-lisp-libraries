@@ -8,6 +8,7 @@ Approved section lists the same libraries.
 
 | Pitched | Library | What it is | Status |
 |---|---|---|---|
+| 2026-12-27 | [cl-oqs](https://github.com/thephoeron/cl-oqs) | Open quantum systems in continuous time: master equations, quantum trajectories, steady states and the noise channel of a driven gate, exact in rationals where the input is. | Pitch only: pitch, survey and build plan, no code yet. |
 | 2026-12-26 | [protocol-beta](https://github.com/thephoeron/protocol-beta) | Protocol Buffers in pure, portable Common Lisp, with its own `.proto` compiler, messages as CLOS classes and a decoder that is safe by default, to be measured by Google's conformance suite. | Pitch only: pitch, survey and build plan, no code yet. |
 | 2026-12-26 | [cl-caveat](https://github.com/thephoeron/cl-caveat) | Capability tokens that their holders can narrow offline: macaroons, and Biscuit read through protocol-beta, with an authorizer built on cl-datalog. | Pitch only: pitch, survey and build plan, no code yet. |
 | 2026-12-24 | [cl-dmrg](https://github.com/thephoeron/cl-dmrg) | Matrix product states and operators for one-dimensional quantum many-body problems: ground states by DMRG and time evolution by TEBD, in floating point with controlled truncation. | Pitch only: pitch, survey and build plan, no code yet. |
