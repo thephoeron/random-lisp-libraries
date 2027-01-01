@@ -346,5 +346,6 @@ Approved pitches, newest first. Each links to its library's repository.
 
 ## Rejected
 
-1. **Declaration auditing** (CL-WARRANT, working name; testing), pitched 2026-12-10. Folded in: the maintainer decided it was more useful as a test-framework feature than as a library of its own, so it became the basis of [cl-falsify](https://github.com/thephoeron/cl-falsify)'s v0.3 (declaration audit and type profile).
-2. **Mutation testing** (CL-MUTATION, working name; testing), pitched 2026-12-02. Withdrawn: not novel, since an earlier survey had found mutation testing in `nerima-lisp/cl-weave` and `KUrushi/nabla`.
+1. **Quantum state and process tomography, readout error mitigation and classical shadows** (CL-TOMOGRAPHY, working name; quantum computing), pitched 2027-01-01. Folded in: [open-blackfire](https://github.com/thephoeron/open-blackfire) already estimates quantum states from measurement samples, with proved error bounds, so the maintainer decided the idea belongs there, with full process tomography as an open-blackfire milestone. That milestone is being planned, not yet built or approved, and open-blackfire's noise estimation for one to three qubits is on an open, unmerged pull request.
+2. **Declaration auditing** (CL-WARRANT, working name; testing), pitched 2026-12-10. Folded in: the maintainer decided it was more useful as a test-framework feature than as a library of its own, so it became the basis of [cl-falsify](https://github.com/thephoeron/cl-falsify)'s v0.3 (declaration audit and type profile).
+3. **Mutation testing** (CL-MUTATION, working name; testing), pitched 2026-12-02. Withdrawn: not novel, since an earlier survey had found mutation testing in `nerima-lisp/cl-weave` and `KUrushi/nabla`.
