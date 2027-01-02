@@ -8,6 +8,7 @@ Approved section lists the same libraries.
 
 | Pitched | Library | What it is | Status |
 |---|---|---|---|
+| 2027-01-02 | [cl-openpgp](https://github.com/thephoeron/cl-openpgp) | OpenPGP (RFC 9580) in pure, portable Common Lisp: verify, sign, encrypt and decrypt, with no GnuPG and no C library; version 0.1 verifies signatures only. | Pitch only: pitch, survey and build plan, no code yet. |
 | 2026-12-31 | [cl-modern-series](https://github.com/thephoeron/cl-modern-series) | A "drop-in replacement" for SERIES that can sit beside it, on the modernized kernel of cl-power-series: the package `cl-modern-series`, nicknamed `modern-series`, with the nickname `series` in an opt-in second system. | Pitch only: pitch, survey and build plan, no code yet. |
 | 2026-12-31 | [cl-time-series](https://github.com/thephoeron/cl-time-series) | A time series data type with exact time, honest gaps and lag operators: regular, irregular or ordinal time indexes, typed columns and a record of which values were observed, with lag operators through cl-power-series in an optional system. | Pitch only: pitch, survey and build plan, no code yet. |
 | 2026-12-31 | [cl-p-adic](https://github.com/thephoeron/cl-p-adic) | p-adic numbers that know their own precision, as an algebraic data type built on cl-power-series. | Pitch only: pitch, survey and build plan, no code yet. |
